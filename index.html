@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsletter Subscription</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container" id="form-container">
+    <img src="assets\philip-oroni-7rMD7zh5SKo-unsplash.jpg" alt="email icon" class="image">
+
+    <h2>Subscribe to our Newsletter</h2>
+    <p>Join thousands getting emails in their inbox.</p>
+
+    <input type="text" id="email" placeholder="Enter your email" />
+    <span id="error-msg" class="error"></span>
+
+    <button id="subscribe-btn">Subscribe</button>
+  </div>
+
+  <!-- Вдалий діалог -->
+  <dialog id="successDialog">
+    <img src="assets\Icon.png" alt="Success" class="success-image">
+    <p id="successMsg"></p>
+    <button id="closeDialog">Thanks!</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
